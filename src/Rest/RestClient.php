@@ -124,10 +124,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteBankMutation(int $obj_id): null
+    public function deleteBankMutation(int $obj_id): void
     {
         $api = new Api\BankMutationsApi;
         return $api->v30BankObjIdDelete($obj_id);
@@ -136,10 +136,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function matchMutationWithASaleInvoice(int $obj_id, Model\SaleInvoiceBankMutationMatch $obj): null
+    public function matchMutationWithASaleInvoice(int $obj_id, Model\SaleInvoiceBankMutationMatch $obj): void
     {
         $api = new Api\BankMutationsApi;
         return $api->v30BankObjIdMatchPost($obj_id, $obj);
@@ -148,10 +148,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function removeMatchWithASaleInvoice(int $obj_id, Model\SaleInvoiceBankMutationMatch $obj): null
+    public function removeMatchWithASaleInvoice(int $obj_id, Model\SaleInvoiceBankMutationMatch $obj): void
     {
         $api = new Api\BankMutationsApi;
         return $api->v30BankObjIdUnmatchPost($obj_id, $obj);
@@ -209,10 +209,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteBlogAuthor(int $obj_id): null
+    public function deleteBlogAuthor(int $obj_id): void
     {
         $api = new Api\BlogsApi;
         return $api->v30BlogsAuthorsObjIdDelete($obj_id);
@@ -276,10 +276,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteBlog(int $obj_id): null
+    public function deleteBlog(int $obj_id): void
     {
         $api = new Api\BlogsApi;
         return $api->v30BlogsObjIdDelete($obj_id);
@@ -336,10 +336,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteBlogTextParagraph(int $obj_id): null
+    public function deleteBlogTextParagraph(int $obj_id): void
     {
         $api = new Api\BlogsApi;
         return $api->v30BlogsParagraphsTextObjIdDelete($obj_id);
@@ -372,10 +372,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteBlogImageParagraph(int $obj_id): null
+    public function deleteBlogImageParagraph(int $obj_id): void
     {
         $api = new Api\BlogsApi;
         return $api->v30BlogsParagraphsImageObjIdDelete($obj_id);
@@ -433,10 +433,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteBlogCategory(int $obj_id): null
+    public function deleteBlogCategory(int $obj_id): void
     {
         $api = new Api\BlogsApi;
         return $api->v30BlogsCategoriesObjIdDelete($obj_id);
@@ -494,10 +494,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteBlogIssue(int $obj_id): null
+    public function deleteBlogIssue(int $obj_id): void
     {
         $api = new Api\BlogsApi;
         return $api->v30BlogsIssuesObjIdDelete($obj_id);
@@ -555,10 +555,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteCareerPartnerCategory(int $obj_id): null
+    public function deleteCareerPartnerCategory(int $obj_id): void
     {
         $api = new Api\CareerPartnersApi;
         return $api->v30CareerPartnersCategoriesObjIdDelete($obj_id);
@@ -617,10 +617,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteCareerPartner(int $obj_id): null
+    public function deleteCareerPartner(int $obj_id): void
     {
         $api = new Api\CareerPartnersApi;
         return $api->v30CareerPartnersObjIdDelete($obj_id);
@@ -678,10 +678,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteSavedReply(int $obj_id): null
+    public function deleteSavedReply(int $obj_id): void
     {
         $api = new Api\CommunicationApi;
         return $api->v30CommunicationSavedRepliesObjIdDelete($obj_id);
@@ -784,10 +784,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteEvent(int $obj_id): null
+    public function deleteEvent(int $obj_id): void
     {
         $api = new Api\EventsApi;
         return $api->v30EventsObjIdDelete($obj_id);
@@ -842,10 +842,10 @@ readonly class RestClient
      * @generated
      * @param int $event_id 
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function setPresenceOnAllTicketsWithinParticipation(int $event_id, int $obj_id, Model\EventParticipationPresence $obj): null
+    public function setPresenceOnAllTicketsWithinParticipation(int $event_id, int $obj_id, Model\EventParticipationPresence $obj): void
     {
         $api = new Api\EventsApi;
         return $api->v30EventsEventIdParticipationsObjIdSetPresencePost($event_id, $obj_id, $obj);
@@ -855,10 +855,10 @@ readonly class RestClient
      * @generated
      * @param int $event_id 
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function approveParticipation(int $event_id, int $obj_id, Model\EventParticipationConditional $obj): null
+    public function approveParticipation(int $event_id, int $obj_id, Model\EventParticipationConditional $obj): void
     {
         $api = new Api\EventsApi;
         return $api->v30EventsEventIdParticipationsObjIdApprovePost($event_id, $obj_id, $obj);
@@ -868,10 +868,10 @@ readonly class RestClient
      * @generated
      * @param int $event_id 
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function moveParticipationToWaitingList(int $event_id, int $obj_id, Model\EventParticipationConditional $obj): null
+    public function moveParticipationToWaitingList(int $event_id, int $obj_id, Model\EventParticipationConditional $obj): void
     {
         $api = new Api\EventsApi;
         return $api->v30EventsEventIdParticipationsObjIdWaitPost($event_id, $obj_id, $obj);
@@ -881,10 +881,10 @@ readonly class RestClient
      * @generated
      * @param int $event_id 
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function unsubscribeParticipation(int $event_id, int $obj_id, Model\EventParticipationFine $obj): null
+    public function unsubscribeParticipation(int $event_id, int $obj_id, Model\EventParticipationFine $obj): void
     {
         $api = new Api\EventsApi;
         return $api->v30EventsEventIdParticipationsObjIdUnsubscribePost($event_id, $obj_id, $obj);
@@ -894,10 +894,10 @@ readonly class RestClient
      * @generated
      * @param int $event_id 
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function declineParticipation(int $event_id, int $obj_id, Model\EventParticipationFine $obj): null
+    public function declineParticipation(int $event_id, int $obj_id, Model\EventParticipationFine $obj): void
     {
         $api = new Api\EventsApi;
         return $api->v30EventsEventIdParticipationsObjIdDeclinePost($event_id, $obj_id, $obj);
@@ -974,10 +974,10 @@ readonly class RestClient
      * @generated
      * @param int $event_id 
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteTicketType(int $event_id, int $obj_id): null
+    public function deleteTicketType(int $event_id, int $obj_id): void
     {
         $api = new Api\EventsApi;
         return $api->v30EventsEventIdTicketTypesObjIdDelete($event_id, $obj_id);
@@ -986,10 +986,10 @@ readonly class RestClient
     /**
      * @generated
     
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function addANewExternalInvoiceImport(): null
+    public function addANewExternalInvoiceImport(): void
     {
         $api = new Api\ExternalInvoicesApi;
         return $api->v30ExternalInvoicesImportsPost();
@@ -1260,10 +1260,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteGroupFolder(int $obj_id): null
+    public function deleteGroupFolder(int $obj_id): void
     {
         $api = new Api\GroupFoldersApi;
         return $api->v30GroupFoldersObjIdDelete($obj_id);
@@ -1314,10 +1314,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteGroup(int $obj_id): null
+    public function deleteGroup(int $obj_id): void
     {
         $api = new Api\GroupsApi;
         return $api->v30GroupsObjIdDelete($obj_id);
@@ -1377,10 +1377,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteGroupMembership(int $obj_id): null
+    public function deleteGroupMembership(int $obj_id): void
     {
         $api = new Api\GroupsApi;
         return $api->v30GroupsMembershipsObjIdDelete($obj_id);
@@ -1470,10 +1470,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteMemberStatus(int $obj_id): null
+    public function deleteMemberStatus(int $obj_id): void
     {
         $api = new Api\MemberStatusesApi;
         return $api->v30MemberStatusesObjIdDelete($obj_id);
@@ -1574,10 +1574,10 @@ readonly class RestClient
      * @generated
      * @param int $member_id 
      * @param int $log_entry_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteMemberLogEntry(int $member_id, int $log_entry_id): null
+    public function deleteMemberLogEntry(int $member_id, int $log_entry_id): void
     {
         $api = new Api\MembersApi;
         return $api->v30MembersMemberIdLogsLogEntryIdDelete($member_id, $log_entry_id);
@@ -1641,10 +1641,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteMember(int $obj_id): null
+    public function deleteMember(int $obj_id): void
     {
         $api = new Api\MembersApi;
         return $api->v30MembersObjIdDelete($obj_id);
@@ -1706,10 +1706,10 @@ readonly class RestClient
      * @generated
      * @param int $membership_status_id 
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteMembershipStatus(int $membership_status_id, int $obj_id): null
+    public function deleteMembershipStatus(int $membership_status_id, int $obj_id): void
     {
         $api = new Api\MembersApi;
         return $api->v30MembersObjIdStatusesMembershipStatusIdDelete($membership_status_id, $obj_id);
@@ -1787,10 +1787,10 @@ readonly class RestClient
      * @generated
      * @param int $obj_id 
      * @param int $log_entry_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteNewsLogEntry(int $obj_id, int $log_entry_id): null
+    public function deleteNewsLogEntry(int $obj_id, int $log_entry_id): void
     {
         $api = new Api\NewsApi;
         return $api->v30NewsObjIdLogsLogEntryIdDelete($obj_id, $log_entry_id);
@@ -1852,10 +1852,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteNews(int $obj_id): null
+    public function deleteNews(int $obj_id): void
     {
         $api = new Api\NewsApi;
         return $api->v30NewsObjIdDelete($obj_id);
@@ -1926,10 +1926,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteOrganisationCategory(int $obj_id): null
+    public function deleteOrganisationCategory(int $obj_id): void
     {
         $api = new Api\OrganisationsApi;
         return $api->v30OrganisationsCategoriesObjIdDelete($obj_id);
@@ -1992,10 +1992,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteOrganisation(int $obj_id): null
+    public function deleteOrganisation(int $obj_id): void
     {
         $api = new Api\OrganisationsApi;
         return $api->v30OrganisationsObjIdDelete($obj_id);
@@ -2055,10 +2055,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteOrganisationMembership(int $obj_id): null
+    public function deleteOrganisationMembership(int $obj_id): void
     {
         $api = new Api\OrganisationsApi;
         return $api->v30OrganisationsMembershipsObjIdDelete($obj_id);
@@ -2133,10 +2133,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteProductFolder(int $obj_id): null
+    public function deleteProductFolder(int $obj_id): void
     {
         $api = new Api\ProductFoldersApi;
         return $api->v30ProductFoldersObjIdDelete($obj_id);
@@ -2200,10 +2200,10 @@ readonly class RestClient
      * @generated
      * @param int $obj_id 
      * @param int $log_entry_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteProductLogEntry(int $obj_id, int $log_entry_id): null
+    public function deleteProductLogEntry(int $obj_id, int $log_entry_id): void
     {
         $api = new Api\ProductsApi;
         return $api->v30ProductsObjIdLogsLogEntryIdDelete($obj_id, $log_entry_id);
@@ -2264,10 +2264,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteProduct(int $obj_id): null
+    public function deleteProduct(int $obj_id): void
     {
         $api = new Api\ProductsApi;
         return $api->v30ProductsObjIdDelete($obj_id);
@@ -2331,10 +2331,10 @@ readonly class RestClient
      * @generated
      * @param int $obj_id 
      * @param int $log_entry_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteSaleInvoiceLogEntry(int $obj_id, int $log_entry_id): null
+    public function deleteSaleInvoiceLogEntry(int $obj_id, int $log_entry_id): void
     {
         $api = new Api\SaleInvoicesApi;
         return $api->v30SaleInvoicesObjIdLogsLogEntryIdDelete($obj_id, $log_entry_id);
@@ -2405,10 +2405,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteSaleInvoice(int $obj_id): null
+    public function deleteSaleInvoice(int $obj_id): void
     {
         $api = new Api\SaleInvoicesApi;
         return $api->v30SaleInvoicesObjIdDelete($obj_id);
@@ -2417,10 +2417,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function sendASaleInvoice(int $obj_id, Model\SaleInvoiceSend $obj): null
+    public function sendASaleInvoice(int $obj_id, Model\SaleInvoiceSend $obj): void
     {
         $api = new Api\SaleInvoicesApi;
         return $api->v30SaleInvoicesObjIdSendPost($obj_id, $obj);
@@ -2429,10 +2429,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function remindASaleInvoice(int $obj_id): null
+    public function remindASaleInvoice(int $obj_id): void
     {
         $api = new Api\SaleInvoicesApi;
         return $api->v30SaleInvoicesObjIdRemindPost($obj_id);
@@ -2441,10 +2441,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function markSaleInvoiceAsUncollectible(int $obj_id): null
+    public function markSaleInvoiceAsUncollectible(int $obj_id): void
     {
         $api = new Api\SaleInvoicesApi;
         return $api->v30SaleInvoicesObjIdMarkUncollectiblePost($obj_id);
@@ -2453,10 +2453,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function markSaleInvoiceAsCollectible(int $obj_id): null
+    public function markSaleInvoiceAsCollectible(int $obj_id): void
     {
         $api = new Api\SaleInvoicesApi;
         return $api->v30SaleInvoicesObjIdMarkCollectiblePost($obj_id);
@@ -2465,10 +2465,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function downloadASaleInvoiceAsPDFFile(int $obj_id): null
+    public function downloadASaleInvoiceAsPDFFile(int $obj_id): void
     {
         $api = new Api\SaleInvoicesApi;
         return $api->v30SaleInvoicesObjIdDownloadGet($obj_id);
@@ -2566,10 +2566,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteStorageObject(int $obj_id): null
+    public function deleteStorageObject(int $obj_id): void
     {
         $api = new Api\StorageApi;
         return $api->v30StorageObjIdDelete($obj_id);
@@ -2578,10 +2578,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function uploadAFileToAnExistingStorageObject(int $obj_id, mixed $obj): null
+    public function uploadAFileToAnExistingStorageObject(int $obj_id, mixed $obj): void
     {
         $api = new Api\StorageApi;
         return $api->v30StorageObjIdFileContentPut($obj_id, $obj);
@@ -2658,10 +2658,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteStorageFolder(int $obj_id): null
+    public function deleteStorageFolder(int $obj_id): void
     {
         $api = new Api\StorageFoldersApi;
         return $api->v30StorageFoldersObjIdDelete($obj_id);
@@ -2731,10 +2731,10 @@ readonly class RestClient
     /**
      * @generated
      * @param int $obj_id 
-     * @return null
+     * @return void
      * @throws ApiException
      */
-    public function deleteWebhook(int $obj_id): null
+    public function deleteWebhook(int $obj_id): void
     {
         $api = new Api\WebhooksApi;
         return $api->v30WebhooksObjIdDelete($obj_id);
