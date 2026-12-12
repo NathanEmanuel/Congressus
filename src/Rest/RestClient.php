@@ -1606,10 +1606,10 @@ readonly class RestClient
      * @return Model\Member
      * @throws ApiException
      */
-    public function createMember(?array $context = null, Model\CreateMember $obj): Model\Member
+    public function createMember(Model\CreateMember $obj, ?array $context = null): Model\Member
     {
         $api = new Api\MembersApi;
-        return $api->v30MembersPost($context, $obj);
+        return $api->v30MembersPost($obj, $context);
     }
 
     /**
@@ -1632,10 +1632,10 @@ readonly class RestClient
      * @return Model\MemberWithCustomFields
      * @throws ApiException
      */
-    public function updateMember(int $obj_id, ?array $context = null, Model\MemberWithCustomFields $obj): Model\MemberWithCustomFields
+    public function updateMember(int $obj_id, Model\MemberWithCustomFields $obj, ?array $context = null): Model\MemberWithCustomFields
     {
         $api = new Api\MembersApi;
-        return $api->v30MembersObjIdPut($obj_id, $context, $obj);
+        return $api->v30MembersObjIdPut($obj_id, $obj, $context);
     }
 
     /**
