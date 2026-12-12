@@ -922,7 +922,7 @@ readonly class RestClient
      * @param string $is_available_for_external Filter on `is_available_for_external`
      * @param string[] $availability_status Filter by Availability
      * @param string $order 
-     * @return Model\TicketType[]
+     * @return Model\EventTicketType[]
      * @throws ApiException
      */
     public function listTicketTypes(int $limit, int $obj_id, ?string $is_available_for_members = null, ?string $is_available_for_external = null, ?array $availability_status = null, ?string $order = null): array
