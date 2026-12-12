@@ -7,9 +7,9 @@
     </include>
   </coverage>
   <testsuites>
-    <testsuite name="tests">
-      <directory>./test/Api</directory>
-      <directory>./test/Model</directory>
+    <testsuite name="rest">
+      <directory>./test/Rest/Api</directory>
+      <directory>./test/Rest/Model</directory>
     </testsuite>
   </testsuites>
   <php>

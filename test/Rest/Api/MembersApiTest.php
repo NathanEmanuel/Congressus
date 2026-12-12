@@ -28,9 +28,12 @@
 
 namespace NathanEmanuel\Congressus\Test\Rest\Api;
 
-use \NathanEmanuel\Congressus\Rest\Configuration;
-use \NathanEmanuel\Congressus\Rest\ApiException;
-use \NathanEmanuel\Congressus\Rest\ObjectSerializer;
+use GuzzleHttp\Client;
+use GuzzleHttp\Handler\MockHandler;
+use GuzzleHttp\HandlerStack;
+use GuzzleHttp\Middleware;
+use GuzzleHttp\Psr7\Response;
+use \NathanEmanuel\Congressus\Rest\Api\MembersApi;
 use PHPUnit\Framework\TestCase;
 
 /**
@@ -296,7 +299,34 @@ class MembersApiTest extends TestCase
      */
     public function testV30MembersSearchGet()
     {
-        // TODO: implement
-        self::markTestIncomplete('Not implemented');
+        $history = [];
+        $handler = HandlerStack::create(new MockHandler([
+            new Response(200, ['Content-Type' => 'application/json'], json_encode([
+                'total' => 0,
+                'has_prev' => false,
+                'prev_num' => null,
+                'has_next' => false,
+                'next_num' => null,
+                'data' => [],
+            ])),
+        ]));
+        $handler->push(Middleware::history($history));
+
+        $api = new MembersApi(new Client(['handler' => $handler]));
+        $response = $api->v30MembersSearchGet('Ada Lovelace', 2, 10, 'lastname');
+
+        self::assertSame(0, $response->getTotal());
+        self::assertSame([], $response->getData());
+
+        $request = $history[0]['request'];
+        self::assertSame('GET', $request->getMethod());
+        self::assertSame('/v30/members/search', $request->getUri()->getPath());
+        parse_str($request->getUri()->getQuery(), $query);
+        self::assertSame([
+            'term' => 'Ada Lovelace',
+            'page' => '2',
+            'page_size' => '10',
+            'order' => 'lastname',
+        ], $query);
     }
 }
